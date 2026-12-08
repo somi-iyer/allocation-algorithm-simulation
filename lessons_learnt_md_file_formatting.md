@@ -38,7 +38,7 @@ Link Styles:
 
 Read the [Algorithm](ALGORITHM.md) before starting. Link to another file.
 
-Jump straight to the [What it does](#what-it-does). Example of anchor heading.
+Jump straight to the [Mermaid Diagram](#mermaid-diagram). Example of anchor heading.
 
 You can also use relative path and anchor heading combination
 
@@ -51,7 +51,7 @@ Embed images
 
 ![Project Screenshot](Something.png)
 
-
+# Mermaid Diagram
 ```mermaid
 graph TD
     A[Start] --> B(Process Data)
